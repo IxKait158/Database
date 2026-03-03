@@ -1,0 +1,9 @@
+﻿/database.sln
+
+x64/
+database/
+
+[Bb]in/
+[Oo]bj/
+.idea/
+*.user
